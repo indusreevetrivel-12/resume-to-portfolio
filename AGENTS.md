@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Keep portfolio profile, resume content, and project-filter logic in `src/lib/portfolio-content.ts` as typed static data because this portfolio has no need for editable or remote content.
